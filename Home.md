@@ -1,8 +1,13 @@
-# Welcome to the Squit wiki!
+# Welcome to the BoSMi Wiki
 
-This is the Squit WiKi!
+BoSMi, the robomouse, is an open hardware and firmware project aimed at educators, researchers, and hobbyists.
 
-Coming soon!
+## Main Sections
+- [Hardware Specifications](Hardware-Specifications.md)
+- [Firmware Specifications](Firmware-Specifications.md)
+- [User Guide](User-Guide.md)
+- [AI Interface](AI-Interface.md)
+- [Contributing](Contributing.md)
+- [License and Credits](License-and-Credits.md)
 
-Per maggiori informazioni, consulta la nostra [Guida di Installazione](guida-di-installazione).
 
