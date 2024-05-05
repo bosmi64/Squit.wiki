@@ -16,5 +16,5 @@
 
 ![Circuit Diagram](diagrams/diagramma-circuito.png)
 
-Per visualizzare il diagramma del circuito, scarica il file PDF [qui](diagrams/diagramma-circuito.pdf).
+Per scaricare il PDF del diagramma del circuito clicca [qui](diagrams/diagramma-circuito.pdf).
 
