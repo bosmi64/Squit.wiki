@@ -4,7 +4,7 @@ BoSMi, the robomouse, is an open hardware and firmware project aimed at educator
 
 ## Main Sections
 - [Hardware Specifications](Hardware-Specifications.md)
-- [Firmware Specifications](Firmware%u2010Specifications.md)
+- [Firmware Specifications](Firmware%E2%80%90Specifications.md)
 - [User Guide](User-Guide.md)
 - [AI Interface](AI-Interface.md)
 - [Contributing](Contributing.md)
