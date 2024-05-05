@@ -14,7 +14,7 @@
 ## I/O Ports
 - I2C ports, USB port for console interface, analog input ports
 
-![Circuit Diagram](diagrams/diagramma-circuito.pdf)
+![Circuit Diagram](diagrams/diagramma-circuito.png)
 
 Per visualizzare il diagramma del circuito, scarica il file PDF [qui](diagrams/diagramma-circuito.pdf).
 
